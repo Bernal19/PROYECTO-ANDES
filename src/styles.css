@@ -1,0 +1,397 @@
+
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar {
+  background: #333;
+  padding: 10px;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  margin-right: 15px;
+}
+
+.container {
+  padding: 20px;
+}
+
+.book-list {
+  list-style: none;
+  padding: 0;
+}
+
+.book-item {
+  background: white;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 5px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.book-item button {
+  margin-left: 5px;
+}
+
+.book-form {
+  margin: 15px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.book-form input {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.book-form button {
+  background: #333;
+  color: white;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.book-form button:hover {
+  background: #555;
+}
+h2 {
+  color: #333;
+  text-align: center;
+}
+
+button {
+  border: none;
+  padding: 8px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+/* --- NAVBAR MEJORADO --- */
+.navbar {
+  background: #222;
+  padding: 15px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.navbar a {
+  color: #fff;
+  text-decoration: none;
+  margin-right: 25px;
+  font-size: 1.2rem; /* 🔥 más grande */
+  font-weight: bold;
+  letter-spacing: 0.5px;
+  transition: all 0.3s ease;
+}
+
+.navbar a:hover {
+  color: #ffcc00;
+  transform: scale(1.1); /* efecto sutil */
+}
+
+/* --- Logo o título si lo tienes --- */
+.navbar .logo {
+  font-size: 1.6rem;
+  font-weight: bold;
+  color: #ffcc00;
+}
+
+/* Página de inicio */
+.home {
+  text-align: center;
+  margin-top: 50px;
+}
+
+.home h1 {
+  color: #222;
+  margin-bottom: 10px;
+}
+
+/* Login */
+
+.login-container {
+  max-width: 420px;
+  margin: 80px auto;
+  background: #1e1e1e;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+  color: #fff;
+  text-align: center;
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+.login-container h2 {
+  margin-bottom: 20px;
+  font-size: 1.8rem;
+  color: #ac4191;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.login-form input {
+  display: block;
+  width: 100%;
+  margin-bottom: 18px;
+  padding: 12px;
+  border: 1px solid #444;
+  border-radius: 6px;
+  background: #2a2a2a;
+  color: #fff;
+  font-size: 1rem;
+  transition: 0.3s ease;
+}
+
+.login-form input:focus {
+  border-color: #ac4191;
+  outline: none;
+  box-shadow: 0 0 8px rgba(255, 204, 0, 0.5);
+}
+
+.login-form button {
+  width: 100%;
+  background: #ac4191;
+  color: #222;
+  padding: 12px;
+  border-radius: 6px;
+  border: none;
+  font-weight: bold;
+  font-size: 1.1rem;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.login-form button:hover {
+  background: #ac4191;
+  transform: scale(1.03);
+}
+
+/* Efecto suave de entrada */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Texto de ayuda o enlaces */
+.login-container p {
+  margin-top: 15px;
+  font-size: 0.9rem;
+  color: #ccc;
+}
+
+.login-container a {
+  color: #ac4191;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.login-container a:hover {
+  text-decoration: underline;
+}
+
+
+.user-info {
+  float: right;
+  color: white;
+  margin-right: 10px;
+}
+
+.user-info button {
+  margin-left: 10px;
+  background: #ff4d4d;
+  border: none;
+  padding: 5px 8px;
+  border-radius: 5px;
+  cursor: pointer;
+  color: white;
+}
+
+.user-info button:hover {
+  background: #e60000;
+}
+/* Biblioteca mejorada */
+.book-item img {
+  display: block;
+  margin: 0 auto 10px;
+}
+
+.book-item button {
+  border: none;
+  padding: 6px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+  color: white;
+  transition: 0.3s;
+}
+
+.book-item button:first-child {
+  background: #007bff;
+}
+
+.book-item button:last-child {
+  background: #dc3545;
+}
+
+.book-item button:hover {
+  opacity: 0.8;
+}
+
+/* Formulario de libro centrado */
+.book-form {
+  margin: 20px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 100%;
+}
+
+.book-form input {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.book-form button {
+  background: #333;
+  color: white;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.book-form button:hover {
+  background: #555;
+}
+/* Alertas */
+.alert {
+  margin: 15px 0;
+  padding: 12px;
+  border-radius: 5px;
+  text-align: center;
+  font-weight: bold;
+}
+
+.alert.success {
+  background: #d4edda;
+  color: #155724;
+  border: 1px solid #c3e6cb;
+}
+
+.alert.warning {
+  background: #fff3cd;
+  color: #856404;
+  border: 1px solid #ffeeba;
+}
+/* ---------- HOME ---------- */
+
+.home-hero {
+  background-image: url("https://images.unsplash.com/photo-1524995997946-a1c2e315a42f");
+  background-size: cover;
+  background-position: center;
+  height: 90vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.home-overlay {
+  background: rgba(0, 0, 0, 0.6);
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.home-content {
+  text-align: center;
+  color: white;
+  max-width: 600px;
+  padding: 20px;
+  animation: fadeInUp 1.2s ease;
+}
+
+.home-title {
+  font-size: 2.8rem;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.home-subtitle {
+  font-size: 1.2rem;
+  margin-bottom: 30px;
+  color: #f0f0f0;
+}
+
+.home-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.btn-primary,
+.btn-secondary {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  text-decoration: none;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.btn-primary {
+  background: #ffcc00;
+  color: #222;
+}
+
+.btn-primary:hover {
+  background: #ffd633;
+}
+
+.btn-secondary {
+  background: transparent;
+  border: 2px solid #fff;
+  color: #fff;
+}
+
+.btn-secondary:hover {
+  background: #fff;
+  color: #333;
+}
+
+/* Animación suave */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
